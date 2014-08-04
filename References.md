@@ -1,0 +1,7 @@
+A very large portion of the boiler plate code comes from Scott Hacket's [article](http://www.codeproject.com/Articles/15410/Creating-a-Custom-NET-Profiler) on CodeProject. This is the start of something great, it uses ATL for writing the COM server and implements the interface in a very succinct way. I've re-written a lot of the code he uses so I did not include his header, but he still deserves credit.
+
+The next big code study comes from the .NET 1.1 GCP and HST profilers. Scott also references these in the CodeProject article. These were written by the CLR team as demonstrations of what the API can provide. The APIs are the base ICorProfilerCallback and ICorProfilerInfo APIs but the helpers, function calls and other resources will get you jump started in reading metadata and generating useful data.
+
+David Broman's [blog](http://blogs.msdn.com/b/davbr/) is a great place to find his MSDN articles and deep dive write-ups on the CLR Profiling API. It does not appear to be active as the API has been handed over to the CLR team but there is still a ton of great information.
+
+Check out [this](http://blogs.msdn.com/b/jkeljo/archive/2005/08/11/450506.aspx) MSDN article for information on the Enter, Leave and Tail function hooks. It describes in good detail what you have to do to make them work and how they are implemented. It include the x86, x64, and even IA64 version of the hooks.
