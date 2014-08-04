@@ -5,3 +5,5 @@ The next big code study comes from the .NET 1.1 GCP and HST profilers. Scott als
 David Broman's [blog](http://blogs.msdn.com/b/davbr/) is a great place to find his MSDN articles and deep dive write-ups on the CLR Profiling API. It does not appear to be active as the API has been handed over to the CLR team but there is still a ton of great information.
 
 Check out [this](http://blogs.msdn.com/b/jkeljo/archive/2005/08/11/450506.aspx) MSDN article for information on the Enter, Leave and Tail function hooks. It describes in good detail what you have to do to make them work and how they are implemented. It include the x86, x64, and even IA64 version of the hooks.
+
+I have recently stumbled upon [AppNeta's Simple CLR Profiler](https://github.com/appneta/SimpleCLRProfiler) and they have a wealth of information in their code bases, not just for the profiler but other tools as well.
