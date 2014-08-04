@@ -2,12 +2,13 @@
 There really isn't one. I'm writing this utility in my spare time mainly for learning but also to bring some deeper topics into the opensource space. Tentatively I plan to do the following; mind you this is a wish list more so than a guarantee.
 
 ## Specific Goals
-These goals are some of my "get it working" to see if it can be done ideas. They will more than likely muddy up the first series of commits but will probably be branched if I feel it's getting weird. But they also drive some long term decisions. These are in no particular order and may come AFTER all of the other profiling details are hammered out.
+These goals are some of my "get it working" to see "if it can be done" ideas. These ideas will more than likely muddy up the first series of commits but will probably be branched if I feel it's getting weird. However frivolous they might seem, they also drive some long term decisions. These are in no particular order and may come AFTER all of the other profiling details are hammered out.
 
-- Correlate .NET SqlClient executions to the corresponding execution plan
+- Correlate SqlClient executions to the corresponding execution plan
+- Support custom IL injection
 - Rewrite IL for some troublesome Microsoft assemblies I work with on a regular basis
 - Create a server/host architecture for remote monitoring
-- Create a Kanban interface for the remote monitoring application
+- Create a Kibana interface for the remote monitoring application
 - Create an Elasticsearch interface for holistic monitoring
 - Create a Splunk interface for holistic monitoring
 
@@ -15,6 +16,7 @@ These goals are some of my "get it working" to see if it can be done ideas. They
 ## Profiling General
 1. Function tracking / stack traces
   1. Provide a configurable way to capture ELT for specified methods
+  1. Support inheritance
   1. Generate shadow stacks
   1. Generate snapshots
   1. Generate path of data execution from well defined entry points
@@ -26,6 +28,11 @@ These goals are some of my "get it working" to see if it can be done ideas. They
     1. Windows Services Applications
     1. Console Applications
     1. WPF Applications
+
+1. Track exceptions
+  1. Both handled and unhandled
+  1. Configurable filtering
+  1. Support inheritance
 
 1. Track system suspension events
 
