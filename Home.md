@@ -1,4 +1,4 @@
-# Welcome to the opensource-clrprofiler wiki!
+# Welcome to the chainsapm wiki!
 
 Hey there! If you've made it to this github project you are probably like me and looking to create a CLR profiler. Well, you're in luck. 
 
